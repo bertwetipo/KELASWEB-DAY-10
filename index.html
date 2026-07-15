@@ -1,0 +1,1236 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BEM Universitas Baliem Papua</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class'
+        }
+    </script>
+</head>
+
+<body class="bg-gray-100 dark:bg-slate-900 transition duration-500">
+
+    <!-- NAVBAR -->
+    <nav class="fixed top-0 left-0 w-full z-50
+backdrop-blur-xl
+bg-white/70
+dark:bg-slate-900/70
+shadow-lg
+border-b
+border-white/20">
+
+        <div class="max-w-7xl mx-auto">
+
+            <div class="flex justify-between items-center h-20 px-6">
+
+                <!-- Logo -->
+                <!-- Logo + Judul -->
+                <a href="#" class="flex items-center gap-3">
+                    <img src="inage/OIP.jpg" alt="Logo BEM Universitas Baliem Papua" class="w-10 h-10 object-contain">
+
+                    <div class="flex flex-col">
+                        <span class="text-lg font-bold text-blue-400">
+                            ORGANISASI BEM
+                        </span>
+                        <span class="text-xs text-blue-300">
+                            Universitas Baliem Papua
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden lg:flex items-center gap-8">
+
+                    <a href="#home" class="text-gray-700 dark:text-white hover:text-blue-600 transition font-medium">
+                        Home
+                    </a>
+
+                    <a href="#profil" class="text-gray-700 dark:text-white hover:text-blue-600 transition font-medium">
+                        Profil
+                    </a>
+
+                    <a href="#struktur" class="text-gray-700 dark:text-white hover:text-blue-600 transition font-medium">
+                        Struktur
+                    </a>
+
+                    <a href="#program" class="text-gray-700 dark:text-white hover:text-blue-600 transition font-medium">
+                        Program Kerja
+                    </a>
+
+                    <a href="#galeri" class="text-gray-700 dark:text-white hover:text-blue-600 transition font-medium">
+                        Galeri
+                    </a>
+
+                    <a href="#kontak" class="text-gray-700 dark:text-white hover:text-blue-600 transition font-medium">
+                        Kontak
+                    </a>
+
+                </div>
+
+                <!-- Right Button -->
+                <div class="flex items-center gap-3">
+
+                    <!-- Dark Mode -->
+                    <button id="theme-toggle"
+                        class="w-10 h-10 rounded-full bg-gray-200 dark:bg-slate-700 flex items-center justify-center hover:scale-110 transition">
+
+                        <i data-feather="moon"></i>
+
+                    </button>
+
+                    <!-- Mobile -->
+                    <button id="menu-btn"
+                        class="lg:hidden w-10 h-10 rounded-lg bg-blue-600 text-white flex items-center justify-center">
+
+                        <i data-feather="menu"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Mobile Menu -->
+
+        <div id="mobile-menu" class="hidden lg:hidden bg-white dark:bg-slate-900 border-t dark:border-slate-700">
+
+            <div class="flex flex-col p-5 space-y-4">
+
+                <a href="#" class="hover:text-blue-600">Home</a>
+
+                <a href="#">Profil</a>
+
+                <a href="#">Struktur</a>
+
+                <a href="#">Program Kerja</a>
+
+                <a href="#">Galeri</a>
+
+                <a href="#">Kontak</a>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- Spacer -->
+
+    <div class="h-24"></div>
+    <!-- ================= HOME ================= -->
+<section id="home"
+class="relative min-h-screen flex items-center overflow-hidden bg-gradient-to-br from-blue-900 via-blue-700 to-sky-500">
+
+    <!-- Background -->
+    <div class="absolute inset-0">
+        <img src="inage/banner.png"
+            class="w-full h-full object-cover opacity-20"
+            alt="Universitas Baliem Papua">
+    </div>
+
+    <!-- Blur -->
+    <div class="absolute inset-0 bg-black/40"></div>
+
+    <div class="relative max-w-7xl mx-auto px-6 lg:px-10">
+
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+
+            <!-- Kiri -->
+            <div>
+
+                <span class="inline-block px-4 py-2 rounded-full bg-blue-500/30 text-blue-100 backdrop-blur-lg border border-white/20">
+                    🎓 Badan Eksekutif Mahasiswa
+                </span>
+
+                <h1 class="mt-6 text-5xl lg:text-7xl font-extrabold text-white leading-tight">
+                    BEM
+                    <span class="text-yellow-300">
+                        Universitas Baliem Papua
+                    </span>
+                </h1>
+
+                <p class="mt-8 text-blue-100 text-lg leading-relaxed">
+                    Selamat datang di Website Resmi Badan Eksekutif Mahasiswa
+                    Universitas Baliem Papua.
+
+                    Kami hadir sebagai wadah aspirasi, pengembangan
+                    kepemimpinan, kreativitas, dan pelayanan mahasiswa
+                    menuju generasi Papua yang cerdas, mandiri,
+                    dan berkarakter.
+                </p>
+
+                <div class="mt-10 flex flex-wrap gap-5">
+
+                    <a href="#profil"
+                    class="px-8 py-4 bg-yellow-400 text-blue-900 rounded-xl font-bold shadow-xl hover:scale-105 transition">
+
+                        Jelajahi Profil
+
+                    </a>
+
+                    <a href="#kontak"
+                    class="px-8 py-4 border-2 border-white text-white rounded-xl hover:bg-white hover:text-blue-900 transition">
+
+                        Hubungi Kami
+
+                    </a>
+
+                </div>
+
+                <!-- Statistik -->
+                <div class="grid grid-cols-3 gap-5 mt-14">
+
+                    <div class="bg-white/10 backdrop-blur-lg rounded-2xl p-5 border border-white/20">
+
+                        <h2 class="text-3xl font-bold text-white">
+                            300+
+                        </h2>
+
+                        <p class="text-blue-100 text-sm">
+                            Mahasiswa Aktif
+                        </p>
+
+                    </div>
+
+                    <div class="bg-white/10 backdrop-blur-lg rounded-2xl p-5 border border-white/20">
+
+                        <h2 class="text-3xl font-bold text-white">
+                            25+
+                        </h2>
+
+                        <p class="text-blue-100 text-sm">
+                            Program Kerja
+                        </p>
+
+                    </div>
+
+                    <div class="bg-white/10 backdrop-blur-lg rounded-2xl p-5 border border-white/20">
+
+                        <h2 class="text-3xl font-bold text-white">
+                            10+
+                        </h2>
+
+                        <p class="text-blue-100 text-sm">
+                            Organisasi Internal
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Kanan -->
+            <div class="flex justify-center">
+
+                <div class="relative">
+
+                    <div class="absolute -inset-4 bg-blue-400 rounded-full blur-3xl opacity-40 animate-pulse"></div>
+
+                    <img src="inage/banner.png"
+                    class="relative w-80 lg:w-[420px] rounded-full border-8 border-white shadow-2xl object-cover">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================ END HOME ================= -->
+<!-- ===================== PROFIL ===================== -->
+<section id="profil" class="py-24 bg-gray-100 dark:bg-slate-900">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+        <!-- Judul -->
+        <div class="text-center mb-16">
+
+            <span class="text-blue-600 font-semibold uppercase tracking-widest">
+                Profil
+            </span>
+
+            <h2 class="text-4xl md:text-5xl font-extrabold text-gray-800 dark:text-white mt-3">
+                BEM Universitas Baliem Papua
+            </h2>
+
+            <div class="w-24 h-1 bg-blue-600 mx-auto mt-5 rounded-full"></div>
+
+            <p class="mt-6 text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
+                Badan Eksekutif Mahasiswa (BEM) Universitas Baliem Papua merupakan organisasi
+                kemahasiswaan yang berperan sebagai wadah aspirasi, pengembangan kepemimpinan,
+                kreativitas, dan pengabdian kepada masyarakat bagi seluruh mahasiswa.
+            </p>
+
+        </div>
+
+        <!-- Isi -->
+        <div class="grid lg:grid-cols-2 gap-14 items-center">
+
+            <!-- Gambar -->
+            <div>
+
+                <img src="inage/pkkmb.jpg"
+                     alt="Profil BEM"
+                     class="rounded-3xl shadow-2xl w-full">
+
+            </div>
+
+            <!-- Deskripsi -->
+            <div>
+
+                <h3 class="text-3xl font-bold text-gray-800 dark:text-white mb-6">
+                    Tentang BEM UNIBA Papua
+                </h3>
+
+                <p class="text-gray-600 dark:text-gray-300 leading-8 mb-6">
+                    BEM Universitas Baliem Papua hadir sebagai organisasi mahasiswa yang
+                    bertujuan membangun karakter kepemimpinan, meningkatkan kualitas akademik,
+                    memperkuat persatuan mahasiswa, serta menjadi mitra strategis universitas
+                    dalam mendukung kegiatan kemahasiswaan.
+                </p>
+
+                <p class="text-gray-600 dark:text-gray-300 leading-8">
+                    Melalui berbagai program kerja di bidang pendidikan, sosial,
+                    budaya, olahraga, penelitian, dan pengabdian kepada masyarakat,
+                    BEM berkomitmen menciptakan mahasiswa yang aktif, kreatif,
+                    inovatif, dan bertanggung jawab.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Visi & Misi -->
+        <div class="grid md:grid-cols-2 gap-8 mt-20">
+
+            <!-- Visi -->
+            <div class="bg-white dark:bg-slate-800 rounded-2xl shadow-lg p-8">
+
+                <h3 class="text-2xl font-bold text-blue-600 mb-5">
+                    🌟 Visi
+                </h3>
+
+                <p class="text-gray-600 dark:text-gray-300 leading-8">
+                    Menjadikan BEM Universitas Baliem Papua sebagai organisasi mahasiswa
+                    yang profesional, inovatif, berintegritas, serta mampu menjadi
+                    penggerak perubahan positif bagi mahasiswa dan masyarakat.
+                </p>
+
+            </div>
+
+            <!-- Misi -->
+            <div class="bg-white dark:bg-slate-800 rounded-2xl shadow-lg p-8">
+
+                <h3 class="text-2xl font-bold text-blue-600 mb-5">
+                    🎯 Misi
+                </h3>
+
+                <ul class="space-y-3 text-gray-600 dark:text-gray-300">
+
+                    <li>✅ Menyalurkan aspirasi mahasiswa secara demokratis.</li>
+
+                    <li>✅ Meningkatkan kualitas kepemimpinan mahasiswa.</li>
+
+                    <li>✅ Mengembangkan kreativitas dan inovasi mahasiswa.</li>
+
+                    <li>✅ Menjalin kerja sama dengan berbagai pihak.</li>
+
+                    <li>✅ Mendorong kegiatan sosial dan pengabdian kepada masyarakat.</li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ===================== STRUKTUR ORGANISASI ===================== -->
+<section id="struktur" class="py-24 bg-white dark:bg-slate-950">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+        <!-- Judul -->
+        <div class="text-center mb-16">
+
+            <span class="text-blue-600 font-semibold uppercase tracking-widest">
+                Struktur Organisasi
+            </span>
+
+            <h2 class="text-4xl font-extrabold text-gray-800 dark:text-white mt-3">
+                Kepengurusan BEM Universitas Baliem Papua
+            </h2>
+
+            <p class="mt-5 text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
+                Badan Eksekutif Mahasiswa Universitas Baliem Papua terdiri dari pengurus
+                yang bekerja sama untuk menjalankan program kerja serta melayani aspirasi mahasiswa.
+            </p>
+
+        </div>
+
+        <!-- Ketua & Wakil -->
+        <div class="flex justify-center mb-12">
+
+            <div class="bg-blue-600 text-white rounded-3xl shadow-2xl p-8 w-80 text-center">
+
+                <img src="inage/ketua.jpeg"
+                class="w-32 h-32 rounded-full mx-auto object-cover border-4 border-white">
+
+                <h3 class="mt-5 text-2xl font-bold">
+                    Yohas H
+                </h3>
+
+                <p class="text-blue-100">
+                    Presiden Mahasiswa
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="flex justify-center mb-20">
+
+            <div class="bg-yellow-400 rounded-3xl shadow-xl p-8 w-72 text-center">
+
+                <img src="inage/ketua.jpeg"
+                class="w-28 h-28 rounded-full mx-auto object-cover border-4 border-white">
+
+                <h3 class="mt-5 text-xl font-bold text-gray-800">
+                    Maxi H
+                </h3>
+
+                <p class="text-gray-700">
+                    Wakil Presiden Mahasiswa
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Pengurus -->
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+            <!-- Sekretaris -->
+            <div class="bg-gray-100 dark:bg-slate-800 rounded-2xl shadow-lg p-6 text-center">
+
+                <img src="inage/ketua.jpeg"
+                class="w-24 h-24 rounded-full mx-auto object-cover">
+
+                <h4 class="mt-4 font-bold text-xl dark:text-white">
+                    HALMIS MOHI
+                </h4>
+
+                <p class="text-blue-600">
+                    Sekretaris
+                </p>
+
+            </div>
+
+            <!-- Bendahara -->
+            <div class="bg-gray-100 dark:bg-slate-800 rounded-2xl shadow-lg p-6 text-center">
+
+                <img src="inage/ketua.jpeg"
+                class="w-24 h-24 rounded-full mx-auto object-cover">
+
+                <h4 class="mt-4 font-bold text-xl dark:text-white">
+                    ROSALINA HUBY
+                </h4>
+
+                <p class="text-blue-600">
+                    Bendahara
+                </p>
+
+            </div>
+
+            <!-- Humas -->
+            <div class="bg-gray-100 dark:bg-slate-800 rounded-2xl shadow-lg p-6 text-center">
+
+                <img src="inage/ketua.jpeg"
+                class="w-24 h-24 rounded-full mx-auto object-cover">
+
+                <h4 class="mt-4 font-bold text-xl dark:text-white">
+                    YOSUA  ELOPERE
+                </h4>
+
+                <p class="text-blue-600">
+                    Koordinator Humas
+                </p>
+
+            </div>
+
+            <!-- PSDM -->
+            <div class="bg-gray-100 dark:bg-slate-800 rounded-2xl shadow-lg p-6 text-center">
+
+                <img src="inage/ketua.jpeg"
+                class="w-24 h-24 rounded-full mx-auto object-cover">
+
+                <h4 class="mt-4 font-bold text-xl dark:text-white">
+                    YEU BALYO
+                </h4>
+
+                <p class="text-blue-600">
+                    Kor dokumentasi
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Divisi -->
+        <div class="mt-20">
+
+            <h3 class="text-3xl font-bold text-center text-gray-800 dark:text-white mb-10">
+                Divisi BEM
+            </h3>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <div class="bg-white dark:bg-slate-800 rounded-2xl shadow-lg p-6">
+                    <h4 class="text-xl font-bold text-blue-600">
+                        📚 Divisi Pendidikan
+                    </h4>
+                    <p class="mt-3 text-gray-600 dark:text-gray-300">
+                        Mengembangkan kegiatan akademik, seminar, pelatihan, dan peningkatan kualitas mahasiswa.
+                    </p>
+                </div>
+
+                <div class="bg-white dark:bg-slate-800 rounded-2xl shadow-lg p-6">
+                    <h4 class="text-xl font-bold text-blue-600">
+                        🌱 Divisi Sosial
+                    </h4>
+                    <p class="mt-3 text-gray-600 dark:text-gray-300">
+                        Menyelenggarakan kegiatan sosial, bakti masyarakat, dan aksi kemanusiaan.
+                    </p>
+                </div>
+
+                <div class="bg-white dark:bg-slate-800 rounded-2xl shadow-lg p-6">
+                    <h4 class="text-xl font-bold text-blue-600">
+                        🎨 Divisi Seni & Budaya
+                    </h4>
+                    <p class="mt-3 text-gray-600 dark:text-gray-300">
+                        Mengembangkan kreativitas mahasiswa melalui seni, budaya, dan pelestarian budaya Papua.
+                    </p>
+                </div>
+
+                <div class="bg-white dark:bg-slate-800 rounded-2xl shadow-lg p-6">
+                    <h4 class="text-xl font-bold text-blue-600">
+                        ⚽ Divisi Olahraga
+                    </h4>
+                    <p class="mt-3 text-gray-600 dark:text-gray-300">
+                        Mengelola kegiatan olahraga dan kompetisi antar mahasiswa.
+                    </p>
+                </div>
+
+                <div class="bg-white dark:bg-slate-800 rounded-2xl shadow-lg p-6">
+                    <h4 class="text-xl font-bold text-blue-600">
+                        💻 Divisi Teknologi Informasi
+                    </h4>
+                    <p class="mt-3 text-gray-600 dark:text-gray-300">
+                        Mengelola website, media sosial, dokumentasi digital, dan publikasi BEM.
+                    </p>
+                </div>
+
+                <div class="bg-white dark:bg-slate-800 rounded-2xl shadow-lg p-6">
+                    <h4 class="text-xl font-bold text-blue-600">
+                        🤝 Divisi Kemitraan
+                    </h4>
+                    <p class="mt-3 text-gray-600 dark:text-gray-300">
+                        Menjalin kerja sama dengan organisasi mahasiswa, universitas, dan mitra eksternal.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= PROGRAM KERJA ================= -->
+<section id="program" class="py-24 bg-gray-100 dark:bg-slate-900">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+        <!-- Judul -->
+        <div class="text-center mb-16">
+
+            <span class="text-blue-600 font-semibold uppercase tracking-widest">
+                Program Kerja
+            </span>
+
+            <h2 class="text-4xl md:text-5xl font-extrabold text-gray-800 dark:text-white mt-3">
+                Program Kerja BEM Universitas Baliem Papua
+            </h2>
+
+            <p class="mt-6 text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
+                Program kerja BEM disusun sebagai bentuk pelayanan kepada mahasiswa
+                serta mendukung pengembangan akademik, kepemimpinan, sosial, budaya,
+                olahraga, dan teknologi di lingkungan Universitas Baliem Papua.
+            </p>
+
+        </div>
+
+        <!-- Card Program -->
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- 1 -->
+            <div class="bg-white dark:bg-slate-800 rounded-3xl shadow-lg hover:shadow-2xl transition p-8">
+
+                <div class="text-5xl mb-5">🎓</div>
+
+                <h3 class="text-2xl font-bold text-blue-600">
+                    Seminar Nasional
+                </h3>
+
+                <p class="mt-4 text-gray-600 dark:text-gray-300 leading-7">
+                    Menyelenggarakan seminar, pelatihan, dan workshop untuk meningkatkan
+                    wawasan mahasiswa dalam bidang akademik dan teknologi.
+                </p>
+
+            </div>
+
+            <!-- 2 -->
+            <div class="bg-white dark:bg-slate-800 rounded-3xl shadow-lg hover:shadow-2xl transition p-8">
+
+                <div class="text-5xl mb-5">❤️</div>
+
+                <h3 class="text-2xl font-bold text-red-600">
+                    Bakti Sosial
+                </h3>
+
+                <p class="mt-4 text-gray-600 dark:text-gray-300 leading-7">
+                    Melaksanakan kegiatan sosial, donor darah, bantuan kemanusiaan,
+                    dan pengabdian kepada masyarakat.
+                </p>
+
+            </div>
+
+            <!-- 3 -->
+            <div class="bg-white dark:bg-slate-800 rounded-3xl shadow-lg hover:shadow-2xl transition p-8">
+
+                <div class="text-5xl mb-5">🌿</div>
+
+                <h3 class="text-2xl font-bold text-green-600">
+                    Peduli Lingkungan
+                </h3>
+
+                <p class="mt-4 text-gray-600 dark:text-gray-300 leading-7">
+                    Program penghijauan kampus, kerja bakti, dan edukasi menjaga
+                    kebersihan lingkungan.
+                </p>
+
+            </div>
+
+            <!-- 4 -->
+            <div class="bg-white dark:bg-slate-800 rounded-3xl shadow-lg hover:shadow-2xl transition p-8">
+
+                <div class="text-5xl mb-5">⚽</div>
+
+                <h3 class="text-2xl font-bold text-yellow-600">
+                    Pekan Olahraga Mahasiswa
+                </h3>
+
+                <p class="mt-4 text-gray-600 dark:text-gray-300 leading-7">
+                    Menyelenggarakan turnamen olahraga seperti sepak bola,
+                    voli, futsal, badminton, dan atletik.
+                </p>
+
+            </div>
+
+            <!-- 5 -->
+            <div class="bg-white dark:bg-slate-800 rounded-3xl shadow-lg hover:shadow-2xl transition p-8">
+
+                <div class="text-5xl mb-5">💻</div>
+
+                <h3 class="text-2xl font-bold text-cyan-600">
+                    Pelatihan Teknologi
+                </h3>
+
+                <p class="mt-4 text-gray-600 dark:text-gray-300 leading-7">
+                    Pelatihan HTML, CSS, JavaScript, desain grafis,
+                    keamanan siber, dan pengembangan aplikasi.
+                </p>
+
+            </div>
+
+            <!-- 6 -->
+            <div class="bg-white dark:bg-slate-800 rounded-3xl shadow-lg hover:shadow-2xl transition p-8">
+
+                <div class="text-5xl mb-5">🎭</div>
+
+                <h3 class="text-2xl font-bold text-purple-600">
+                    Festival Seni & Budaya
+                </h3>
+
+                <p class="mt-4 text-gray-600 dark:text-gray-300 leading-7">
+                    Menampilkan seni, musik, tari tradisional Papua,
+                    dan budaya nusantara sebagai bentuk pelestarian budaya.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Target -->
+        <div class="mt-20">
+
+            <div class="bg-blue-600 rounded-3xl p-10 text-white shadow-xl">
+
+                <h3 class="text-3xl font-bold mb-6">
+                    🎯 Target Program Kerja
+                </h3>
+
+                <div class="grid md:grid-cols-2 gap-6">
+
+                    <div>
+                        <ul class="space-y-3">
+                            <li>✅ Meningkatkan kualitas akademik mahasiswa.</li>
+                            <li>✅ Mengembangkan jiwa kepemimpinan.</li>
+                            <li>✅ Menumbuhkan rasa persatuan dan solidaritas.</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <ul class="space-y-3">
+                            <li>✅ Memperkuat kerja sama dengan pihak kampus.</li>
+                            <li>✅ Mendorong inovasi mahasiswa.</li>
+                            <li>✅ Memberikan manfaat bagi masyarakat Papua.</li>
+                        </ul>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- =============== END PROGRAM KERJA =============== -->
+
+<!-- ================= GALERI ================= -->
+<section id="galeri" class="py-24 bg-white dark:bg-slate-950">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+        <!-- Judul -->
+        <div class="text-center mb-16">
+
+            <span class="text-blue-600 font-semibold uppercase tracking-widest">
+                Galeri Kegiatan
+            </span>
+
+            <h2 class="text-4xl md:text-5xl font-extrabold text-gray-800 dark:text-white mt-3">
+                Dokumentasi BEM Universitas Baliem Papua
+            </h2>
+
+            <p class="mt-6 text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
+                Dokumentasi berbagai kegiatan Badan Eksekutif Mahasiswa Universitas Baliem Papua
+                dalam bidang akademik, sosial, budaya, olahraga, dan pengabdian kepada masyarakat.
+            </p>
+
+        </div>
+
+        <!-- Galeri -->
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- Foto 1 -->
+            <div class="group overflow-hidden rounded-3xl shadow-xl">
+
+                <img src="inage/seminar1.jpg"
+                     alt="Seminar Mahasiswa"
+                     class="w-full h-72 object-cover group-hover:scale-110 transition duration-500">
+
+                <div class="bg-white dark:bg-slate-800 p-5">
+                    <h3 class="font-bold text-xl dark:text-white">
+                        Seminar Mahasiswa
+                    </h3>
+                    <p class="text-gray-600 dark:text-gray-300 mt-2">
+                        Seminar nasional dan pelatihan kepemimpinan mahasiswa.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Foto 2 -->
+            <div class="group overflow-hidden rounded-3xl shadow-xl">
+
+                <img src="inage/sosial1.jpg"
+                     alt="Bakti Sosial"
+                     class="w-full h-72 object-cover group-hover:scale-110 transition duration-500">
+
+                <div class="bg-white dark:bg-slate-800 p-5">
+                    <h3 class="font-bold text-xl dark:text-white">
+                        Bakti Sosial
+                    </h3>
+                    <p class="text-gray-600 dark:text-gray-300 mt-2">
+                        Kegiatan sosial bersama masyarakat sekitar.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Foto 3 -->
+            <div class="group overflow-hidden rounded-3xl shadow-xl">
+
+                <img src="inage/budaya.png"
+                     alt="Festival Budaya"
+                     class="w-full h-72 object-cover group-hover:scale-110 transition duration-500">
+
+                <div class="bg-white dark:bg-slate-800 p-5">
+                    <h3 class="font-bold text-xl dark:text-white">
+                        Festival Budaya Papua
+                    </h3>
+                    <p class="text-gray-600 dark:text-gray-300 mt-2">
+                        Pelestarian budaya melalui seni dan tari tradisional Papua.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Foto 4 -->
+            <div class="group overflow-hidden rounded-3xl shadow-xl">
+
+                <img src="inage/olaraga.jpg"
+                     alt="Olahraga"
+                     class="w-full h-72 object-cover group-hover:scale-110 transition duration-500">
+
+                <div class="bg-white dark:bg-slate-800 p-5">
+                    <h3 class="font-bold text-xl dark:text-white">
+                        Pekan Olahraga
+                    </h3>
+                    <p class="text-gray-600 dark:text-gray-300 mt-2">
+                        Turnamen olahraga antar mahasiswa Universitas Baliem Papua.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Foto 5 -->
+            <div class="group overflow-hidden rounded-3xl shadow-xl">
+
+                <img src="inage/rapat.png"
+                     alt="Rapat BEM"
+                     class="w-full h-72 object-cover group-hover:scale-110 transition duration-500">
+
+                <div class="bg-white dark:bg-slate-800 p-5">
+                    <h3 class="font-bold text-xl dark:text-white">
+                        Rapat Pengurus
+                    </h3>
+                    <p class="text-gray-600 dark:text-gray-300 mt-2">
+                        Rapat koordinasi pengurus BEM dalam menyusun program kerja.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Foto 6 -->
+            <div class="group overflow-hidden rounded-3xl shadow-xl">
+
+                <img src="inage/masyaratkannnnn.png"
+                     alt="Pengabdian Masyarakat"
+                     class="w-full h-72 object-cover group-hover:scale-110 transition duration-500">
+
+                <div class="bg-white dark:bg-slate-800 p-5">
+                    <h3 class="font-bold text-xl dark:text-white">
+                        Pengabdian Masyarakat
+                    </h3>
+                    <p class="text-gray-600 dark:text-gray-300 mt-2">
+                        Kegiatan pelayanan dan pengabdian kepada masyarakat Papua.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ============== END GALERI ============== -->
+
+<!-- ===================== KONTAK ===================== -->
+<section id="kontak" class="py-24 bg-gray-100 dark:bg-slate-900">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+        <!-- Judul -->
+        <div class="text-center mb-16">
+
+            <span class="text-blue-600 font-semibold uppercase tracking-widest">
+                Hubungi Kami
+            </span>
+
+            <h2 class="text-4xl md:text-5xl font-extrabold text-gray-800 dark:text-white mt-3">
+                Kontak BEM Universitas Baliem Papua
+            </h2>
+
+            <p class="mt-6 text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
+                Jika Anda memiliki pertanyaan, saran, atau ingin bekerja sama dengan
+                Badan Eksekutif Mahasiswa Universitas Baliem Papua, silakan hubungi kami.
+            </p>
+
+        </div>
+
+        <div class="grid lg:grid-cols-2 gap-10">
+
+            <!-- Informasi Kontak -->
+            <div class="bg-white dark:bg-slate-800 rounded-3xl shadow-xl p-8">
+
+                <h3 class="text-2xl font-bold text-blue-600 mb-6">
+                    Informasi Kontak
+                </h3>
+
+                <div class="space-y-5">
+
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full bg-blue-600 text-white flex items-center justify-center">
+                            📍
+                        </div>
+
+                        <div>
+                            <h4 class="font-bold dark:text-white">Alamat</h4>
+                            <p class="text-gray-600 dark:text-gray-300">
+                                Universitas Baliem Papua, Wamena,
+                                Kabupaten Jayawijaya, Papua Pegunungan
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full bg-green-600 text-white flex items-center justify-center">
+                            📞
+                        </div>
+
+                        <div>
+                            <h4 class="font-bold dark:text-white">WhatsApp</h4>
+                            <p class="text-gray-600 dark:text-gray-300">
+                                +62 812-3456-7890
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full bg-red-600 text-white flex items-center justify-center">
+                            📧
+                        </div>
+
+                        <div>
+                            <h4 class="font-bold dark:text-white">Email</h4>
+                            <p class="text-gray-600 dark:text-gray-300">
+                                bem@uniba.ac.id
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full bg-sky-600 text-white flex items-center justify-center">
+                            🌐
+                        </div>
+
+                        <div>
+                            <h4 class="font-bold dark:text-white">Media Sosial</h4>
+                            <p class="text-gray-600 dark:text-gray-300">
+                                Instagram : @bem_uniba_papua<br>
+                                Facebook : BEM Universitas Baliem Papua
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Form Kontak -->
+            <div class="bg-white dark:bg-slate-800 rounded-3xl shadow-xl p-8">
+
+                <h3 class="text-2xl font-bold text-blue-600 mb-6">
+                    Kirim Pesan
+                </h3>
+
+                <form>
+
+                    <div class="mb-5">
+                        <label class="block mb-2 dark:text-white">Nama Lengkap</label>
+                        <input type="text"
+                        class="w-full p-4 rounded-xl border focus:ring-2 focus:ring-blue-500 outline-none"
+                        placeholder="Masukkan nama Anda">
+                    </div>
+
+                    <div class="mb-5">
+                        <label class="block mb-2 dark:text-white">Email</label>
+                        <input type="email"
+                        class="w-full p-4 rounded-xl border focus:ring-2 focus:ring-blue-500 outline-none"
+                        placeholder="Masukkan email">
+                    </div>
+
+                    <div class="mb-5">
+                        <label class="block mb-2 dark:text-white">Subjek</label>
+                        <input type="text"
+                        class="w-full p-4 rounded-xl border focus:ring-2 focus:ring-blue-500 outline-none"
+                        placeholder="Subjek pesan">
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="block mb-2 dark:text-white">Pesan</label>
+                        <textarea rows="5"
+                        class="w-full p-4 rounded-xl border focus:ring-2 focus:ring-blue-500 outline-none"
+                        placeholder="Tulis pesan Anda..."></textarea>
+                    </div>
+
+                    <button
+                    class="w-full bg-blue-600 hover:bg-blue-700 text-white py-4 rounded-xl font-bold transition">
+                        Kirim Pesan
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+        <!-- Google Maps -->
+        <div class="mt-16">
+
+            <div class="rounded-3xl overflow-hidden shadow-xl">
+
+                <iframe
+                    src="https://www.google.com/maps?q=Wamena,Papua&output=embed"
+                    width="100%"
+                    height="450"
+                    style="border:0;"
+                    loading="lazy">
+                </iframe>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= FOOTER ================= -->
+<footer class="bg-slate-950 text-gray-300 pt-16">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+        <div class="grid lg:grid-cols-4 md:grid-cols-2 gap-10">
+
+            <!-- Logo -->
+            <div>
+
+                <div class="flex items-center gap-3 mb-5">
+
+                    <img src="inage/OIP.jpg"
+                    class="w-14 h-14 rounded-full border-2 border-blue-500">
+
+                    <div>
+
+                        <h2 class="text-xl font-bold text-white">
+                            BEM UNIBA PAPUA
+                        </h2>
+
+                        <p class="text-sm text-gray-400">
+                            Universitas Baliem Papua
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <p class="leading-7 text-gray-400">
+                    Badan Eksekutif Mahasiswa Universitas Baliem Papua
+                    merupakan wadah aspirasi mahasiswa yang aktif,
+                    kreatif, inovatif, dan berintegritas.
+                </p>
+
+            </div>
+
+            <!-- Menu -->
+            <div>
+
+                <h3 class="text-xl font-bold text-white mb-5">
+                    Menu
+                </h3>
+
+                <ul class="space-y-3">
+
+                    <li><a href="#home" class="hover:text-blue-400 transition">Home</a></li>
+
+                    <li><a href="#profil" class="hover:text-blue-400 transition">Profil</a></li>
+
+                    <li><a href="#struktur" class="hover:text-blue-400 transition">Struktur Organisasi</a></li>
+
+                    <li><a href="#program-kerja" class="hover:text-blue-400 transition">Program Kerja</a></li>
+
+                    <li><a href="#galeri" class="hover:text-blue-400 transition">Galeri</a></li>
+
+                    <li><a href="#kontak" class="hover:text-blue-400 transition">Kontak</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- Kontak -->
+            <div>
+
+                <h3 class="text-xl font-bold text-white mb-5">
+                    Kontak
+                </h3>
+
+                <div class="space-y-3">
+
+                    <p>📍 Wamena, Papua Pegunungan</p>
+
+                    <p>📞 +62 812-3456-7890</p>
+
+                    <p>📧 bem@uniba.ac.id</p>
+
+                </div>
+
+            </div>
+
+            <!-- Sosial Media -->
+            <div>
+
+                <h3 class="text-xl font-bold text-white mb-5">
+                    Ikuti Kami
+                </h3>
+
+                <div class="flex gap-4">
+
+                    <a href="#" class="w-12 h-12 rounded-full bg-blue-600 flex items-center justify-center hover:scale-110 duration-300">
+                        <i data-feather="facebook"></i>
+                    </a>
+
+                    <a href="#" class="w-12 h-12 rounded-full bg-pink-600 flex items-center justify-center hover:scale-110 duration-300">
+                        <i data-feather="instagram"></i>
+                    </a>
+
+                    <a href="#" class="w-12 h-12 rounded-full bg-sky-500 flex items-center justify-center hover:scale-110 duration-300">
+                        <i data-feather="twitter"></i>
+                    </a>
+
+                    <a href="#" class="w-12 h-12 rounded-full bg-red-600 flex items-center justify-center hover:scale-110 duration-300">
+                        <i data-feather="youtube"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Text Berjalan -->
+        <div class="mt-12 bg-blue-700 rounded-xl py-3 overflow-hidden">
+
+            <marquee behavior="scroll" direction="left" scrollamount="7">
+
+                <span class="font-bold text-white text-lg">
+                    🚧 WEBSITE DALAM PENGEMBANGAN • TERIMA KASIH TELAH MENGUNJUNGI WEBSITE RESMI BEM UNIVERSITAS BALIEM PAPUA • 🚧
+                </span>
+
+            </marquee>
+
+        </div>
+
+        <!-- Copyright -->
+        <div class="border-t border-gray-700 mt-10 py-6">
+
+            <div class="flex flex-col lg:flex-row justify-between items-center gap-4">
+
+                <p class="text-gray-400 text-center">
+
+                    © 2026 BEM Universitas Baliem Papua.
+                    All Rights Reserved.
+
+                </p>
+
+                <p class="text-gray-400">
+
+                    Developed by
+                    <span class="text-blue-400 font-bold">
+                        Bert Wetipo
+                    </span>
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Back To Top -->
+    <button onclick="window.scrollTo({top:0,behavior:'smooth'})"
+    class="fixed bottom-8 right-8 bg-blue-600 hover:bg-blue-700 w-14 h-14 rounded-full shadow-2xl text-white text-2xl transition">
+
+        ↑
+
+    </button>
+
+</footer>
+
+<!-- Feather Icons -->
+<script>
+feather.replace();
+</script>
+<!-- =================== END KONTAK =================== -->
+    <script>
+
+        feather.replace();
+
+        // Mobile Menu
+
+        const menuBtn = document.getElementById('menu-btn');
+
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.onclick = () => {
+            mobileMenu.classList.toggle('hidden');
+        }
+
+        // Theme
+
+        const toggle = document.getElementById('theme-toggle');
+
+        toggle.onclick = () => {
+            document.documentElement.classList.toggle('dark');
+
+            if (document.documentElement.classList.contains('dark')) {
+                localStorage.theme = "dark";
+            } else {
+                localStorage.theme = "light";
+            }
+
+        }
+
+        // Load Theme
+
+        if (localStorage.theme === "dark") {
+            document.documentElement.classList.add('dark');
+        }
+
+    </script>
+
+</body>
+
+</html>
